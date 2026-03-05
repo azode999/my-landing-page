@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GIIT advanced landing page</title>
+  <!-- Font Awesome 6 (free) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="landing.css">
+ 
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav class="navbar">
+        <span class="logo">GIIT AFRICA</span>
+        <button class="menu-toggle" id="menuToggle" aria-label="menu"><i class="fas fa-bars"></i></button>
+        <div class="nav-links" id="navLinks">
+          <a href="#hero">Home</a>
+          <a href="#features">Features</a>
+          <a href="#stats">Stats</a>
+          <a href="#cta">Contact</a>
+          <a href="#" class="btn btn-primary" style="padding:0.5rem 1.8rem;">Sign in</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section id="hero" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1>Build faster <br> with advanced tools</h1>
+          <p>Modern landing page with animated counters, glassmorphism, and smooth interactions — crafted for developers who care.</p>
+          <div class="hero-actions">
+            <a href="#" class="btn btn-primary">Start free trial <i class="fas fa-arrow-right" style="margin-left:8px;"></i></a>
+            <a href="#" class="btn btn-outline">Live demo</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <!-- <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='400' viewBox='0 0 600 400'%3E%3Crect width='600' height='400' fill='%233b82f6' rx='24' /%3E%3Ccircle cx='200' cy='150' r='40' fill='%23facc15' /%3E%3Ccircle cx='400' cy='250' r='60' fill='%23ffffff' opacity='0.3' /%3E%3Cpath d='M100 300 L250 200 L400 300 L500 180' stroke='white' stroke-width='8' fill='none' stroke-linecap='round' /%3E%3C/svg%3E" -->
+               <!-- alt="abstract hero illustration"> -->
+                <img src="images for programmers.jpeg" alt="">
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section id="features" class="features">
+      <div class="container">
+        <div class="section-header">
+          <h2>Designed for the next generation</h2>
+          <p>Everything you need in a modern landing page — interactive, clean, and extensible.</p>
+        </div>
+        <div class="card-grid">
+          <div class="feature-card">
+            <i class="fas fa-bolt"></i>
+            <h3>Fast & fluid</h3>
+            <p>Optimized animations and micro‑interactions run at 60fps. Zero jank.</p>
+          </div>
+          <div class="feature-card">
+            <i class="fas fa-mobile-alt"></i>
+            <h3>Fully responsive</h3>
+            <p>From 4K displays to small phones, every detail adjusts perfectly.</p>
+          </div>
+          <div class="feature-card">
+            <i class="fas fa-chart-line"></i>
+            <h3>Smart counters</h3>
+            <p>Scroll-triggered number counters with smooth easing (see below).</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS WITH JS COUNTER -->
+    <section id="stats" class="stats">
+      <div class="container stats-grid">
+        <div class="stat-item">
+          <div class="stat-number" id="stat1" data-target="85">0</div>
+          <div class="stat-label">HTML%</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" id="stat2" data-target="80">0</div>
+          <div class="stat-label">CSS%</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" id="stat3" data-target="60">0</div>
+          <div class="stat-label">JavaScript%</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" id="stat4" data-target="60">0</div>
+          <div class="stat-label">React%</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA + dynamic JS message -->
+    <section id="cta" class="cta">
+      <div class="container cta-box">
+        <h2>Take control of your workflow</h2>
+        <p>Join 10,000+ teams that build better with giit.</p>
+        <a href="#" class="btn btn-primary" style="font-size:1.2rem; padding:1rem 3rem;" id="ctaButton">Get started <i class="fas fa-rocket"></i></a>
+        <div id="clickMessage"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-flex">
+      <span>&copy; 2026 giit Labs. All rights reserved.</span>
+      <div class="social-links">
+
+        <a href="https://x.com/AZODE999"
+        target="_blank">
+          <i class="fab fa-twitter"></i>
+        </a>
+
+        <i class="fab fa-github"></i>
+        <i class="fab fa-facebook"></i>
+        <i class="fab fa-instagram"></i>
+      </div>
+    </div>
+  </footer>
+
+
+
+  <!-- tiny extra style for smooth menu -->
+  <style>
+    .nav-links { transition: none; } /* we let it show/hide instantly but you can add fade */
+    #clickMessage { transition: opacity 0.2s; }
+  </style>
+</body>
+<script src="landing.js"></script>
+</html>
